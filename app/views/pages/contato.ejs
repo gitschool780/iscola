@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<link rel="stylesheet" href="/css/stilo.css">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário de Contato</title>
+</head>
+<body>
+  <h1>Contato</h1>
+<form action="/" method="post">
+<form action="/" method="post">
+
+  <input type="text" name="nome" placeholder="Seu nome">
+  <% if (errors.nome) { %>
+    <p class="error"><%= errors.nome.msg %></p>
+  <% } %>
+
+  <input type="email" name="email" placeholder="Seu e-mail">
+  <% if (errors.email) { %>
+    <p class="error"><%= errors.email.msg %></p>
+  <% } %>
+
+  <input type="text" name="telefone" placeholder="(XX) XXXXX-XXXX">
+  <% if (errors.telefone) { %>
+    <p class="error"><%= errors.telefone.msg %></p>
+  <% } %>
+
+  <input type="text" name="assunto" placeholder="Assunto da mensagem">
+  <% if (errors.assunto) { %>
+    <p class="error"><%= errors.assunto.msg %></p>
+  <% } %>
+
+  <textarea name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+  <% if (errors.mensagem) { %>
+    <p class="error"><%= errors.mensagem.msg %></p>
+  <% } %>
+
+  <button>Enviar</button>
+</form>
+
+<% if (success) { %>
+  <p class="success"><%= success %></p>
+<% } %>
+
+
+</form>
+
+</body>
+<script>
+  let errors = {};
+
+
+
+</script>
+</html>
+
